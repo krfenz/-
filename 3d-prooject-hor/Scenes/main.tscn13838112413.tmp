@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://y3vvoi3p0tix"]
+
+[ext_resource type="PackedScene" uid="uid://b31fmafj7yefb" path="res://Scenes/abandoned_house.tscn" id="1_jjgbg"]
+[ext_resource type="PackedScene" uid="uid://c866wdbce5ql3" path="res://Scenes/key.tscn" id="1_kry3j"]
+[ext_resource type="PackedScene" uid="uid://denluhjl51f1" path="res://Scenes/Player.tscn" id="2_bo1nx"]
+[ext_resource type="Script" uid="uid://c4x1i3yfpxlth" path="res://Scrips/Test_Interact.gd" id="3_8gbba"]
+[ext_resource type="PackedScene" uid="uid://cy2bsbe6un4ge" path="res://Scenes/pause.tscn" id="4_jjvhh"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jjvhh"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_kry3j"]
+
+[node name="Main" type="Node3D" unique_id=1568662763]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=910854351]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1104911779]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 22.647457, 0)
+
+[node name="Key" parent="." unique_id=1050470965 instance=ExtResource("1_kry3j")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -29)
+
+[node name="Abandoned_House" parent="." unique_id=1102776506 instance=ExtResource("1_jjgbg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 39.136967, -0.3017274, 73.17868)
+
+[node name="CharacterBody3D" parent="." unique_id=34850767 instance=ExtResource("2_bo1nx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.86154, 0, -26.236761)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1341696493]
+transform = Transform3D(29.406576, 0, 0, 0, 0.12017739, 0, 0, 0, 24.072365, 1.2043345, -1.6420584, -28.571907)
+use_collision = true
+size = Vector3(1.9547119, 1, 1.9541626)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=228507777]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -26.09525)
+collision_layer = 3
+script = ExtResource("3_8gbba")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1741016443]
+shape = SubResource("BoxShape3D_jjvhh")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D" unique_id=1870823312]
+mesh = SubResource("BoxMesh_kry3j")
+
+[node name="Pause" parent="." unique_id=593183639 instance=ExtResource("4_jjvhh")]

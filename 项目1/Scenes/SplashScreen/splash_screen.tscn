@@ -1,0 +1,117 @@
+[gd_scene load_steps=7 format=3 uid="uid://dfgfo8eo51ysa"]
+
+[ext_resource type="Texture2D" uid="uid://b36b6y8ixtuex" path="res://Apocalypse Character Pack/UI/屏幕截图 2025-07-23 104737.png" id="2_g7kmy"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_bio1j"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_hnr0x"]
+font_size = 24
+font_color = Color(1, 1, 0.552941, 1)
+
+[sub_resource type="Animation" id="Animation_i0nmm"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Logo1:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_8jcts"]
+resource_name = "logo1"
+length = 3.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Logo1:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.49),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_p7sfw"]
+_data = {
+&"RESET": SubResource("Animation_i0nmm"),
+&"logo1": SubResource("Animation_8jcts")
+}
+
+[node name="SplashScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Logo1" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -116.0
+offset_top = -107.0
+offset_right = 120.0
+offset_bottom = 110.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(128, 128)
+texture = SubResource("CompressedTexture2D_bio1j")
+
+[node name="Label" type="Label" parent="Logo1"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -122.0
+offset_top = 105.5
+offset_right = 135.0
+offset_bottom = 145.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "圆市见楠krfenz"
+label_settings = SubResource("LabelSettings_hnr0x")
+
+[node name="Logo2" type="TextureRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -194.0
+offset_top = -218.0
+offset_right = 188.0
+offset_bottom = 215.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(191, 216)
+texture = ExtResource("2_g7kmy")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_p7sfw")
+}

@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://c866wdbce5ql3"]
+
+[ext_resource type="Script" uid="uid://dygfmq1e0nqqy" path="res://Scrips/key.gd" id="1_ut0wq"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hla8l"]
+size = Vector3(0.6381836, 0.12957764, 0.17150879)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ut0wq"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_udxw8"]
+
+[node name="Key" type="StaticBody3D" unique_id=1050470965]
+transform = Transform3D(0.6, 0, 0, 0, 0.6, 0, 0, 0, 0.6, 0, 0, 0)
+collision_layer = 3
+script = ExtResource("1_ut0wq")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=379791006]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.017456051, 0.039077815, 0.035658352)
+shape = SubResource("BoxShape3D_hla8l")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=233640370]
+transform = Transform3D(0.7755625, 0, 0, 0, 0.0644854, 0, 0, 0, 0.07061494, 0.087349236, 0, 0)
+mesh = SubResource("BoxMesh_ut0wq")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="." unique_id=592452786]
+transform = Transform3D(0.0015296473, 5.1896635e-08, -0.03429266, -3.3787797e-05, 0.031099975, 9.950707e-13, 0.17598407, 5.9705408e-06, 0.00029807058, -0.04091501, 0.020122726, 0.057029646)
+mesh = SubResource("BoxMesh_ut0wq")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="." unique_id=1542153177]
+transform = Transform3D(0.0010268171, 7.3528966e-08, -0.034209125, -2.2680973e-05, 0.04406354, 0, 0.11813411, 8.459271e-06, 0.00029734444, 0.17791054, 0.009226084, 0.056807935)
+mesh = SubResource("BoxMesh_ut0wq")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=1645670305]
+transform = Transform3D(0.19424786, 0, 0, 0, 0.025199782, 0, 0, 0, 0.3624429, -0.37032267, 0, 0)
+mesh = SubResource("CylinderMesh_udxw8")

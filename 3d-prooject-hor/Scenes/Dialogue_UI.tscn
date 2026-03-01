@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://drsdynh1qoi70"]
+
+[ext_resource type="Script" uid="uid://bbjpydxp0rkf8" path="res://Scrips/Dialogue_UI.gd" id="1_gby72"]
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=446625600]
+script = ExtResource("1_gby72")
+
+[node name="Control" type="Control" parent="." unique_id=525584024]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="NinePatchRect" type="NinePatchRect" parent="Control" unique_id=1965818068]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Control/NinePatchRect" unique_id=1889005568]
+layout_mode = 0
+offset_left = 148.0
+offset_top = 573.0
+offset_right = 1023.0
+offset_bottom = 638.0
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="Control/NinePatchRect" unique_id=1133864361]
+layout_mode = 0
+offset_left = 148.0
+offset_top = 171.0
+offset_right = 379.0
+offset_bottom = 385.0

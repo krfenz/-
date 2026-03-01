@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c8c0ngovsieup"]
+
+[resource]
+resource_name = "Vidrio.001"
+transparency = 1
+cull_mode = 2
+albedo_color = Color(0.90588236, 0.90588236, 0.90588236, 0.25882354)
+roughness = 0.52

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://n85vxl5r1guc"
+path="res://.godot/imported/GameOver.wav-b1f5f185ca771d1f5c7e29026dc3adf8.sample"
+
+[deps]
+
+source_file="res://Art/Ninja Adventure - Asset Pack/Sounds/Game/GameOver.wav"
+dest_files=["res://.godot/imported/GameOver.wav-b1f5f185ca771d1f5c7e29026dc3adf8.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2
